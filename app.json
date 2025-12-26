@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Flickr Feed App",
+    "slug": "flickr-feed-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {},
+    "platforms": ["ios", "android", "web"]
+  }
+}
+
